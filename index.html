@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Next Level Bank – USMLE Step 2 CK question bank</title>
+<title>Next Level Differentials – USMLE Step 2 CK question bank</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Playfair+Display:ital@1&family=Tiro+Devanagari+Hindi:ital@1&family=Noto+Serif+SC&display=swap" rel="stylesheet">
@@ -217,12 +217,12 @@ mark.hl{background:#fde68a;color:inherit;border-radius:2px;cursor:pointer}
 <body>
 <header><div class="bar">
 <div class="lang" id="lang"></div>
-<a class="logo" href="#/home"><i>N</i>Next Level Bank</a>
+<a class="logo" href="#/home"><i>N</i>Next Level Differentials</a>
 <button id="menu" aria-expanded="false"></button>
 <nav id="nav"></nav>
 </div></header>
 <main id="app"></main>
-<footer><div class="flinks"><a href="#/about" data-i="f_about"></a><a href="#/help" data-i="f_help"></a></div><p>© <span id="yr"></span> <span data-i="f_tm"></span></p><p data-i="f_study"></p></footer>
+<footer><div class="flinks"><a href="#/about" data-i="f_about"></a><a href="#/help" data-i="f_help"></a></div><p>© <span id="yr"></span> Sherlock VIP Solutions. <span data-i="f_tm"></span></p><p data-i="f_study"></p></footer>
 <div id="toast" role="status"></div>
 <div class="drawer" id="labs" role="dialog" aria-labelledby="labs-h" hidden></div>
 <div id="calc" role="dialog" aria-labelledby="calc-h" hidden></div>
@@ -260,7 +260,7 @@ sccpearl:{src:'data:image/jpeg;base64,/9j/2wBDAAQDAwQDAwQEAwQFBAQFBgoHBgYGBg0JCg
 const wimg=(k,cap,o={})=>({img:IMG[k].src,cap,credit:IMG[k].credit,link:IMG[k].link,...o});
 /* ==== END images ==== */
 /* ==== BEGIN figures ==== */
-/* ---------- Original figures (drawn for Next Level Bank; no third-party images) ---------- */
+/* ---------- Original figures (drawn for Next Level Differentials; no third-party images) ---------- */
 const FIG={
  // ROC curve: curve = 'bow' | 'diag'; pt = [FPR, TPR] marker
  roc(curve,pt){const W=300,P=44,S=W-P-16,X=v=>P+v*S,Y=v=>16+S-v*S;let g='';
@@ -963,18 +963,18 @@ const I18N={
 en:{
 nav_home:'Home',nav_create:'Create a test',nav_prior:'Prior tests',nav_search:'Search',nav_services:'More services',nav_donate:'Donate',nav_account:'Account',menu:'Menu',lang_label:'Language',
 t_labs:'Lab values',t_calc:'Calculator',t_hint:'Right-click a choice to cross it out. Select text in the question to highlight it; click a highlight to remove it.',close:'Close',labs_search:'Search lab tests',labs_src:'Reference ranges based on the NBME laboratory values.',th_test:'Test',th_ref:'Reference range',th_si:'SI units',labs_none:'No matching tests.',
-f_about:'About',f_help:'Help',f_tm:'Next Level Bank is a trademark of Sherlock VIP Solutions.',f_study:'Practice content is for study purposes only.',
-guest:'You’re using Next Level Bank as a guest. Tests are kept only until you close this tab. <a href="#/account">Create a free account</a> to save them.',
+f_about:'About',f_help:'Help',f_tm:'Next Level Differentials™ is a trademark of Sherlock VIP Solutions.',f_study:'Practice content is for study purposes only.',
+guest:'You’re using Next Level Differentials as a guest. Tests are kept only until you close this tab. <a href="#/account">Create a free account</a> to save them.',
 lang_note:'',
 home_h1:'Practice questions that reinforce deep concepts.',home_sub:'A USMLE Step 2 CK bank to teach you the “why.”',home_cta1:'Create a test',home_cta2:'Review prior tests',
 st_q:'practice questions',st_t:'topics',st_free:'Free',st_free2:'to use',
 home_quote_by:'Physician-founded USMLE Step 2 CK prep',
-home_quote:'You should not have to compromise quality and cost. Next Level Bank is a resource made by an Ivy-League trained physician and premium tutor that is designed to improve your score for free.',
+home_quote:'You should not have to compromise quality and cost. Next Level Differentials is a resource made by an Ivy-League trained physician and premium tutor that is designed to improve your score for free.',
 c1h:'Build your own test for free',c1p:'Pick topics, question count and a mode: tutor or test.',c2h:'Learn from every answer',c2p:'Explanations are written by an experienced tutor to review both the correct and incorrect answer choices.',c3h:'Track your progress',c3p:'Sign in free to save every test and come back to review it any time.',
 create_h:'Create a test',topics:'Topics',sel_all:'Select all',clear:'Clear',soon:'(soon)',nq:'Number of questions (max {n})',mode:'Mode',m_tutor:'Tutor: see the explanation after each question',m_test:'Test: see all explanations at the end',start:'Start test',err_topic:'Select at least one topic.',
 prior_h:'Prior tests',th_date:'Date',th_mode:'Mode',th_topics:'Topics',th_score:'Score',tutor:'Tutor',test:'Test',n_topics:'{n} topics',review:'Review',no_tests:'No tests yet',no_tests_p:'Finished tests show up here.',
 search_h:'Search questions',search_l:'Search by topic, keyword, subject or question ID (eg 27KM)',qid:'ID',cs_part:'Sequential case · Part {i} of {n}',cs_re:'Case stem (same as Part 1): tap to reread',search_ph:'e.g. hyperkalemia, gout, dementia',results_n:'{n} results',result_1:'1 result',no_match:'No matches',no_match_p:'Try a shorter keyword or a subject name.',s_hint:'Click a question to read it in full. Click it again to answer it as a 1-question test.',s_more:'Click to read the full question',s_open:'Click again to answer this question →',
-about_h:'About Next Level Bank',
+about_h:'About Next Level Differentials',
 about_p1:'This site was created by a current physician in internal medicine who has >10 years of tutor experience. I have been selected to teach at my college all the way to residency to assist my peers. I was trained at a top 10 internal medicine program and scored in the top quartile for USMLE Step2CK.',
 about_p2:'This site was built to give premium level test prep to medical students across the world for free. Please enjoy the resources here and leave feedback on any issues. Take a look at additional services on this website, including personalized tutoring.',
 about_p3:'Good luck studying!',
@@ -982,8 +982,8 @@ svc_h:'More services',svc_rep:'Performance reports',svc_rep_p:'See your percent 
 rep_h:'Performance report',rep_sub:'Percent correct by topic across your {n} prior tests.',rep_sub1:'Percent correct by topic across your 1 prior test.',rep_none:'No finished tests yet. Complete a test to see your performance by topic.',rep_overall:'Overall',th_topic:'Topic',th_correct:'Correct',th_pct:'Percent correct',
 tut_h:'Tutoring',tut_p:'Book a 1:1 or group session with an experienced tutor. Fill out the form below and you will get a reply by email.',f_title:'Title',f_title_ph:'e.g. 1:1 session for Step 2 CK',f_email:'Email',f_subject:'Subject',f_subject_ph:'e.g. Cardiology and biostatistics, weekly group sessions',send_req:'Send request',
 sending:'Sending…',sent_ok:'Thank you! Your message was sent.',sent_err:'Sorry, the message could not be sent. Please try again later.',err_fields:'Please complete all fields.',
-donate_h:'Donate',donate_p:'Next Level Bank stays free thanks to the generosity of its users. If these resources helped you, you can support new questions and features on Buy Me a Coffee.',donate_btn:'Buy me a coffee',donate_note:'Opens buymeacoffee.com in a new tab.',
-help_h:'Help',qfb_h:'Submit a question or feedback on this question',qfb_p:'Your message is sent to the Next Level Bank team with this question attached. Your name and email are not collected.',qfb_ph:'Type your question or feedback…',qfb_send:'Send feedback',contact_h:'Contact us',contact_p:'Send an anonymous message with questions, feedback or problems you found. Your name and email are not collected.',contact_ph:'Type your message…',send:'Send message',err_msg:'Please type a message.',
+donate_h:'Donate',donate_p:'Next Level Differentials stays free thanks to the generosity of its users. If these resources helped you, you can support new questions and features on Buy Me a Coffee.',donate_btn:'Buy me a coffee',donate_note:'Opens buymeacoffee.com in a new tab.',
+help_h:'Help',qfb_h:'Submit a question or feedback on this question',qfb_p:'Your message is sent to the Next Level Differentials team with this question attached. Your name and email are not collected.',qfb_ph:'Type your question or feedback…',qfb_send:'Send feedback',contact_h:'Contact us',contact_p:'Send an anonymous message with questions, feedback or problems you found. Your name and email are not collected.',contact_ph:'Type your message…',send:'Send message',err_msg:'Please type a message.',
 faq:[['Do I need an account to take a test?','No. You can create and take tests as a guest.'],['How do I save my tests?','Create a free account and sign in. Tests finished while signed in are saved automatically.'],['What happens to guest tests?','They stay available under Prior tests until you close the browser tab.'],['What is the difference between Tutor and Test mode?','Tutor shows the explanation right after each answer. Test mode shows everything at the end.'],['I forgot my password.','Accounts are stored only in your browser, so passwords cannot be recovered. Create a new account.'],['Where is my data stored?','In your browser’s local storage on this device. Clearing site data removes it.']],
 signin:'Sign in',create_acct_h:'Create a free account',create_acct:'Create account',uname:'User name',email:'Email',pw:'Password',pw8:'Password (8+ characters)',acct_h:'Account settings',profile:'Profile',saved_n:'{n} saved tests',saved_1:'1 saved test',save:'Save changes',chpw:'Change password',curpw:'Current password',newpw:'New password (8+ characters)',updpw:'Update password',session:'Session',signout:'Sign out',del_h:'Delete account',del_p:'This permanently removes your account and all saved tests from this browser.',del_btn:'Delete account',
 e_email:'Enter a valid email address.',e_uname:'Enter a user name.',e_pw8:'Use a password of at least 8 characters.',e_exists:'An account with this email already exists. Sign in instead.',e_wrong:'Email or password is incorrect.',e_inuse:'That email is already in use.',e_cur:'Current password is incorrect.',e_new8:'New password must be at least 8 characters.',
@@ -996,18 +996,18 @@ sub:{}
 es:{
 nav_home:'Inicio',nav_create:'Crear un examen',nav_prior:'Exámenes anteriores',nav_search:'Buscar',nav_services:'Más servicios',nav_donate:'Donar',nav_account:'Cuenta',menu:'Menú',lang_label:'Idioma',
 t_labs:'Valores de laboratorio',t_calc:'Calculadora',t_hint:'Haz clic derecho en una opción para tacharla. Selecciona texto de la pregunta para resaltarlo; haz clic en un resaltado para quitarlo.',close:'Cerrar',labs_search:'Buscar pruebas de laboratorio',labs_src:'Rangos de referencia basados en los valores de laboratorio del NBME.',th_test:'Prueba',th_ref:'Rango de referencia',th_si:'Unidades SI',labs_none:'No hay pruebas que coincidan.',
-f_about:'Acerca de',f_help:'Ayuda',f_tm:'Next Level Bank es una marca registrada de Sherlock VIP Solutions.',f_study:'El contenido de práctica es solo para fines de estudio.',
-guest:'Estás usando Next Level Bank como invitado. Los exámenes se guardan solo hasta que cierres esta pestaña. <a href="#/account">Crea una cuenta gratuita</a> para guardarlos.',
+f_about:'Acerca de',f_help:'Ayuda',f_tm:'Next Level Differentials™ es una marca de Sherlock VIP Solutions.',f_study:'El contenido de práctica es solo para fines de estudio.',
+guest:'Estás usando Next Level Differentials como invitado. Los exámenes se guardan solo hasta que cierres esta pestaña. <a href="#/account">Crea una cuenta gratuita</a> para guardarlos.',
 lang_note:'Las preguntas y explicaciones están disponibles actualmente en inglés.',
 home_h1:'Preguntas de práctica que refuerzan conceptos profundos.',home_sub:'Un banco de preguntas para el USMLE Step 2 CK que te enseña el “porqué”.',home_cta1:'Crear un examen',home_cta2:'Revisar exámenes anteriores',
 st_q:'preguntas de práctica',st_t:'temas',st_free:'Gratis',st_free2:'para usar',
 home_quote_by:'Preparación para el USMLE Step 2 CK fundada por un médico',
-home_quote:'No deberías tener que sacrificar la calidad por el costo. Next Level Bank es un recurso creado por un médico formado en la Ivy League y tutor de primer nivel, diseñado para mejorar tu puntuación de forma gratuita.',
+home_quote:'No deberías tener que sacrificar la calidad por el costo. Next Level Differentials es un recurso creado por un médico formado en la Ivy League y tutor de primer nivel, diseñado para mejorar tu puntuación de forma gratuita.',
 c1h:'Crea tu propio examen gratis',c1p:'Elige los temas, el número de preguntas y un modo: tutor o examen.',c2h:'Aprende de cada respuesta',c2p:'Las explicaciones, escritas por un tutor con experiencia, repasan tanto la respuesta correcta como las incorrectas.',c3h:'Sigue tu progreso',c3p:'Inicia sesión gratis para guardar cada examen y revisarlo cuando quieras.',
 create_h:'Crear un examen',topics:'Temas',sel_all:'Seleccionar todo',clear:'Borrar',soon:'(próximamente)',nq:'Número de preguntas (máx. {n})',mode:'Modo',m_tutor:'Tutor: ve la explicación después de cada pregunta',m_test:'Examen: ve todas las explicaciones al final',start:'Comenzar examen',err_topic:'Selecciona al menos un tema.',
 prior_h:'Exámenes anteriores',th_date:'Fecha',th_mode:'Modo',th_topics:'Temas',th_score:'Puntuación',tutor:'Tutor',test:'Examen',n_topics:'{n} temas',review:'Revisar',no_tests:'Aún no hay exámenes',no_tests_p:'Los exámenes terminados aparecerán aquí.',
 search_h:'Buscar preguntas',search_l:'Busca por tema, palabra clave, materia o ID de pregunta (p. ej., 27KM)',qid:'ID',cs_part:'Caso secuencial · Parte {i} de {n}',cs_re:'Caso clínico (igual que en la Parte 1): toca para releer',search_ph:'p. ej., hiperpotasemia, gota, demencia',results_n:'{n} resultados',result_1:'1 resultado',no_match:'Sin resultados',no_match_p:'Prueba con una palabra más corta o el nombre de una materia.',s_hint:'Haz clic en una pregunta para leerla completa. Haz clic otra vez para responderla como un examen de 1 pregunta.',s_more:'Haz clic para leer la pregunta completa',s_open:'Haz clic otra vez para responder esta pregunta →',
-about_h:'Acerca de Next Level Bank',
+about_h:'Acerca de Next Level Differentials',
 about_p1:'Este sitio fue creado por un médico de medicina interna en ejercicio con más de 10 años de experiencia como tutor. He sido seleccionado para enseñar desde la universidad hasta la residencia para ayudar a mis compañeros. Me formé en uno de los 10 mejores programas de medicina interna y obtuve una puntuación en el cuartil superior del USMLE Step 2 CK.',
 about_p2:'Este sitio se creó para ofrecer, de forma gratuita, una preparación de nivel premium a estudiantes de medicina de todo el mundo. Disfruta de los recursos y deja tus comentarios sobre cualquier problema. Echa un vistazo a los servicios adicionales de este sitio, incluida la tutoría personalizada.',
 about_p3:'¡Mucha suerte con tus estudios!',
@@ -1015,8 +1015,8 @@ svc_h:'Más servicios',svc_rep:'Informes de rendimiento',svc_rep_p:'Consulta tu 
 rep_h:'Informe de rendimiento',rep_sub:'Porcentaje de aciertos por tema en tus {n} exámenes anteriores.',rep_sub1:'Porcentaje de aciertos por tema en tu examen anterior.',rep_none:'Aún no hay exámenes terminados. Completa un examen para ver tu rendimiento por tema.',rep_overall:'Total',th_topic:'Tema',th_correct:'Correctas',th_pct:'Porcentaje de aciertos',
 tut_h:'Tutoría',tut_p:'Reserva una sesión individual o grupal con un tutor con experiencia. Completa el formulario y recibirás una respuesta por correo electrónico.',f_title:'Título',f_title_ph:'p. ej., sesión individual para Step 2 CK',f_email:'Correo electrónico',f_subject:'Asunto',f_subject_ph:'p. ej., cardiología y bioestadística, sesiones grupales semanales',send_req:'Enviar solicitud',
 sending:'Enviando…',sent_ok:'¡Gracias! Tu mensaje fue enviado.',sent_err:'Lo sentimos, no se pudo enviar el mensaje. Inténtalo de nuevo más tarde.',err_fields:'Completa todos los campos.',
-donate_h:'Donar',donate_p:'Next Level Bank sigue siendo gratuito gracias a la generosidad de sus usuarios. Si estos recursos te ayudaron, puedes apoyar nuevas preguntas y funciones en Buy Me a Coffee.',donate_btn:'Invítame un café',donate_note:'Abre buymeacoffee.com en una pestaña nueva.',
-help_h:'Ayuda',qfb_h:'Envía una pregunta o comentario sobre esta pregunta',qfb_p:'Tu mensaje se envía al equipo de Next Level Bank junto con esta pregunta. No se recopilan tu nombre ni tu correo.',qfb_ph:'Escribe tu pregunta o comentario…',qfb_send:'Enviar comentario',contact_h:'Contáctanos',contact_p:'Envía un mensaje anónimo con preguntas, comentarios o problemas que hayas encontrado. No se recopilan tu nombre ni tu correo.',contact_ph:'Escribe tu mensaje…',send:'Enviar mensaje',err_msg:'Escribe un mensaje.',
+donate_h:'Donar',donate_p:'Next Level Differentials sigue siendo gratuito gracias a la generosidad de sus usuarios. Si estos recursos te ayudaron, puedes apoyar nuevas preguntas y funciones en Buy Me a Coffee.',donate_btn:'Invítame un café',donate_note:'Abre buymeacoffee.com en una pestaña nueva.',
+help_h:'Ayuda',qfb_h:'Envía una pregunta o comentario sobre esta pregunta',qfb_p:'Tu mensaje se envía al equipo de Next Level Differentials junto con esta pregunta. No se recopilan tu nombre ni tu correo.',qfb_ph:'Escribe tu pregunta o comentario…',qfb_send:'Enviar comentario',contact_h:'Contáctanos',contact_p:'Envía un mensaje anónimo con preguntas, comentarios o problemas que hayas encontrado. No se recopilan tu nombre ni tu correo.',contact_ph:'Escribe tu mensaje…',send:'Enviar mensaje',err_msg:'Escribe un mensaje.',
 faq:[['¿Necesito una cuenta para hacer un examen?','No. Puedes crear y hacer exámenes como invitado.'],['¿Cómo guardo mis exámenes?','Crea una cuenta gratuita e inicia sesión. Los exámenes que termines con la sesión iniciada se guardan automáticamente.'],['¿Qué pasa con los exámenes de invitado?','Siguen disponibles en Exámenes anteriores hasta que cierres la pestaña del navegador.'],['¿Cuál es la diferencia entre el modo Tutor y el modo Examen?','El modo Tutor muestra la explicación justo después de cada respuesta. El modo Examen muestra todo al final.'],['Olvidé mi contraseña.','Las cuentas se guardan solo en tu navegador, por lo que las contraseñas no se pueden recuperar. Crea una cuenta nueva.'],['¿Dónde se guardan mis datos?','En el almacenamiento local de tu navegador en este dispositivo. Borrar los datos del sitio los elimina.']],
 signin:'Iniciar sesión',create_acct_h:'Crea una cuenta gratuita',create_acct:'Crear cuenta',uname:'Nombre de usuario',email:'Correo electrónico',pw:'Contraseña',pw8:'Contraseña (8 caracteres o más)',acct_h:'Configuración de la cuenta',profile:'Perfil',saved_n:'{n} exámenes guardados',saved_1:'1 examen guardado',save:'Guardar cambios',chpw:'Cambiar contraseña',curpw:'Contraseña actual',newpw:'Nueva contraseña (8 caracteres o más)',updpw:'Actualizar contraseña',session:'Sesión',signout:'Cerrar sesión',del_h:'Eliminar cuenta',del_p:'Esto elimina de forma permanente tu cuenta y todos los exámenes guardados en este navegador.',del_btn:'Eliminar cuenta',
 e_email:'Introduce un correo electrónico válido.',e_uname:'Introduce un nombre de usuario.',e_pw8:'Usa una contraseña de al menos 8 caracteres.',e_exists:'Ya existe una cuenta con este correo. Inicia sesión.',e_wrong:'El correo o la contraseña son incorrectos.',e_inuse:'Ese correo ya está en uso.',e_cur:'La contraseña actual es incorrecta.',e_new8:'La nueva contraseña debe tener al menos 8 caracteres.',
@@ -1029,18 +1029,18 @@ sub:{'Biostatistics':'Bioestadística','Cardiology':'Cardiología','Dermatology'
 hi:{
 nav_home:'होम',nav_create:'टेस्ट बनाएँ',nav_prior:'पिछले टेस्ट',nav_search:'खोजें',nav_services:'अन्य सेवाएँ',nav_donate:'दान करें',nav_account:'खाता',menu:'मेनू',lang_label:'भाषा',
 t_labs:'लैब मान',t_calc:'कैलकुलेटर',t_hint:'किसी विकल्प को काटने के लिए उस पर राइट-क्लिक करें। हाइलाइट करने के लिए प्रश्न का टेक्स्ट चुनें; हटाने के लिए हाइलाइट पर क्लिक करें।',close:'बंद करें',labs_search:'लैब टेस्ट खोजें',labs_src:'संदर्भ सीमाएँ NBME के लैब मानों पर आधारित हैं।',th_test:'टेस्ट',th_ref:'संदर्भ सीमा',th_si:'SI इकाइयाँ',labs_none:'कोई मिलता-जुलता टेस्ट नहीं।',
-f_about:'परिचय',f_help:'सहायता',f_tm:'Next Level Bank, Sherlock VIP Solutions का ट्रेडमार्क है।',f_study:'अभ्यास सामग्री केवल अध्ययन के लिए है।',
-guest:'आप Next Level Bank का उपयोग अतिथि के रूप में कर रहे हैं। टेस्ट केवल तब तक रहते हैं जब तक आप यह टैब बंद नहीं करते। उन्हें सहेजने के लिए <a href="#/account">निःशुल्क खाता बनाएँ</a>।',
+f_about:'परिचय',f_help:'सहायता',f_tm:'Next Level Differentials™, Sherlock VIP Solutions का ट्रेडमार्क है।',f_study:'अभ्यास सामग्री केवल अध्ययन के लिए है।',
+guest:'आप Next Level Differentials का उपयोग अतिथि के रूप में कर रहे हैं। टेस्ट केवल तब तक रहते हैं जब तक आप यह टैब बंद नहीं करते। उन्हें सहेजने के लिए <a href="#/account">निःशुल्क खाता बनाएँ</a>।',
 lang_note:'प्रश्न और व्याख्याएँ अभी अंग्रेज़ी में उपलब्ध हैं।',
 home_h1:'अभ्यास प्रश्न जो गहरी अवधारणाओं को मज़बूत करते हैं।',home_sub:'USMLE Step 2 CK प्रश्न बैंक, जो आपको “क्यों” सिखाता है।',home_cta1:'टेस्ट बनाएँ',home_cta2:'पिछले टेस्ट देखें',
 st_q:'अभ्यास प्रश्न',st_t:'विषय',st_free:'निःशुल्क',st_free2:'उपयोग के लिए',
 home_quote_by:'चिकित्सक द्वारा स्थापित USMLE Step 2 CK तैयारी',
-home_quote:'आपको गुणवत्ता और लागत के बीच समझौता नहीं करना चाहिए। Next Level Bank एक आइवी लीग में प्रशिक्षित चिकित्सक और प्रीमियम ट्यूटर द्वारा बनाया गया संसाधन है, जो आपके स्कोर को निःशुल्क बेहतर बनाने के लिए तैयार किया गया है।',
+home_quote:'आपको गुणवत्ता और लागत के बीच समझौता नहीं करना चाहिए। Next Level Differentials एक आइवी लीग में प्रशिक्षित चिकित्सक और प्रीमियम ट्यूटर द्वारा बनाया गया संसाधन है, जो आपके स्कोर को निःशुल्क बेहतर बनाने के लिए तैयार किया गया है।',
 c1h:'अपना टेस्ट निःशुल्क बनाएँ',c1p:'विषय, प्रश्नों की संख्या और मोड चुनें: ट्यूटर या टेस्ट।',c2h:'हर उत्तर से सीखें',c2p:'अनुभवी ट्यूटर द्वारा लिखी गई व्याख्याएँ सही और गलत दोनों उत्तर विकल्पों की समीक्षा करती हैं।',c3h:'अपनी प्रगति देखें',c3p:'हर टेस्ट सहेजने और कभी भी उसकी समीक्षा करने के लिए निःशुल्क साइन इन करें।',
 create_h:'टेस्ट बनाएँ',topics:'विषय',sel_all:'सभी चुनें',clear:'हटाएँ',soon:'(जल्द ही)',nq:'प्रश्नों की संख्या (अधिकतम {n})',mode:'मोड',m_tutor:'ट्यूटर: हर प्रश्न के बाद व्याख्या देखें',m_test:'टेस्ट: सभी व्याख्याएँ अंत में देखें',start:'टेस्ट शुरू करें',err_topic:'कम से कम एक विषय चुनें।',
 prior_h:'पिछले टेस्ट',th_date:'तारीख',th_mode:'मोड',th_topics:'विषय',th_score:'स्कोर',tutor:'ट्यूटर',test:'टेस्ट',n_topics:'{n} विषय',review:'समीक्षा',no_tests:'अभी कोई टेस्ट नहीं',no_tests_p:'पूरे किए गए टेस्ट यहाँ दिखेंगे।',
 search_h:'प्रश्न खोजें',search_l:'विषय, कीवर्ड, शाखा या प्रश्न ID (जैसे 27KM) से खोजें',qid:'ID',cs_part:'क्रमिक केस · भाग {i} / {n}',cs_re:'केस विवरण (भाग 1 जैसा): दोबारा पढ़ने के लिए टैप करें',search_ph:'जैसे hyperkalemia, gout, dementia',results_n:'{n} परिणाम',result_1:'1 परिणाम',no_match:'कोई परिणाम नहीं',no_match_p:'छोटा कीवर्ड या विषय का नाम आज़माएँ।',s_hint:'पूरा प्रश्न पढ़ने के लिए उस पर क्लिक करें। 1-प्रश्न टेस्ट के रूप में उत्तर देने के लिए फिर से क्लिक करें।',s_more:'पूरा प्रश्न पढ़ने के लिए क्लिक करें',s_open:'इस प्रश्न का उत्तर देने के लिए फिर से क्लिक करें →',
-about_h:'Next Level Bank के बारे में',
+about_h:'Next Level Differentials के बारे में',
 about_p1:'यह साइट इंटरनल मेडिसिन के एक कार्यरत चिकित्सक ने बनाई है, जिनके पास 10 वर्ष से अधिक का ट्यूटरिंग अनुभव है। मुझे कॉलेज से लेकर रेज़िडेंसी तक अपने साथियों की मदद के लिए पढ़ाने हेतु चुना गया है। मैंने शीर्ष 10 इंटरनल मेडिसिन प्रोग्राम में प्रशिक्षण लिया और USMLE Step 2 CK में शीर्ष चतुर्थक में स्कोर किया।',
 about_p2:'यह साइट दुनिया भर के मेडिकल छात्रों को निःशुल्क प्रीमियम स्तर की परीक्षा तैयारी देने के लिए बनाई गई है। कृपया यहाँ के संसाधनों का आनंद लें और किसी भी समस्या पर अपनी प्रतिक्रिया दें। इस वेबसाइट की अन्य सेवाएँ भी देखें, जिनमें व्यक्तिगत ट्यूटरिंग शामिल है।',
 about_p3:'पढ़ाई के लिए शुभकामनाएँ!',
@@ -1048,8 +1048,8 @@ svc_h:'अन्य सेवाएँ',svc_rep:'प्रदर्शन रि
 rep_h:'प्रदर्शन रिपोर्ट',rep_sub:'आपके {n} पिछले टेस्ट में विषय के अनुसार सही उत्तरों का प्रतिशत।',rep_sub1:'आपके 1 पिछले टेस्ट में विषय के अनुसार सही उत्तरों का प्रतिशत।',rep_none:'अभी कोई पूरा टेस्ट नहीं है। विषय के अनुसार अपना प्रदर्शन देखने के लिए एक टेस्ट पूरा करें।',rep_overall:'कुल',th_topic:'विषय',th_correct:'सही',th_pct:'सही प्रतिशत',
 tut_h:'ट्यूटरिंग',tut_p:'अनुभवी ट्यूटर के साथ 1:1 या समूह सत्र बुक करें। नीचे दिया फ़ॉर्म भरें, आपको ईमेल से उत्तर मिलेगा।',f_title:'शीर्षक',f_title_ph:'जैसे Step 2 CK के लिए 1:1 सत्र',f_email:'ईमेल',f_subject:'विषय',f_subject_ph:'जैसे कार्डियोलॉजी और बायोस्टैटिस्टिक्स, साप्ताहिक समूह सत्र',send_req:'अनुरोध भेजें',
 sending:'भेजा जा रहा है…',sent_ok:'धन्यवाद! आपका संदेश भेज दिया गया।',sent_err:'क्षमा करें, संदेश नहीं भेजा जा सका। कृपया बाद में फिर से प्रयास करें।',err_fields:'कृपया सभी फ़ील्ड भरें।',
-donate_h:'दान करें',donate_p:'Next Level Bank अपने उपयोगकर्ताओं की उदारता से निःशुल्क बना रहता है। यदि इन संसाधनों से आपको मदद मिली है, तो आप Buy Me a Coffee पर नए प्रश्नों और सुविधाओं का समर्थन कर सकते हैं।',donate_btn:'मुझे एक कॉफ़ी पिलाएँ',donate_note:'buymeacoffee.com नए टैब में खुलेगा।',
-help_h:'सहायता',qfb_h:'इस प्रश्न पर अपना सवाल या प्रतिक्रिया भेजें',qfb_p:'आपका संदेश इस प्रश्न के साथ Next Level Bank टीम को भेजा जाता है। आपका नाम और ईमेल एकत्र नहीं किया जाता।',qfb_ph:'अपना सवाल या प्रतिक्रिया लिखें…',qfb_send:'प्रतिक्रिया भेजें',contact_h:'संपर्क करें',contact_p:'प्रश्न, प्रतिक्रिया या मिली समस्याओं के बारे में एक गुमनाम संदेश भेजें। आपका नाम और ईमेल एकत्र नहीं किया जाता।',contact_ph:'अपना संदेश लिखें…',send:'संदेश भेजें',err_msg:'कृपया एक संदेश लिखें।',
+donate_h:'दान करें',donate_p:'Next Level Differentials अपने उपयोगकर्ताओं की उदारता से निःशुल्क बना रहता है। यदि इन संसाधनों से आपको मदद मिली है, तो आप Buy Me a Coffee पर नए प्रश्नों और सुविधाओं का समर्थन कर सकते हैं।',donate_btn:'मुझे एक कॉफ़ी पिलाएँ',donate_note:'buymeacoffee.com नए टैब में खुलेगा।',
+help_h:'सहायता',qfb_h:'इस प्रश्न पर अपना सवाल या प्रतिक्रिया भेजें',qfb_p:'आपका संदेश इस प्रश्न के साथ Next Level Differentials टीम को भेजा जाता है। आपका नाम और ईमेल एकत्र नहीं किया जाता।',qfb_ph:'अपना सवाल या प्रतिक्रिया लिखें…',qfb_send:'प्रतिक्रिया भेजें',contact_h:'संपर्क करें',contact_p:'प्रश्न, प्रतिक्रिया या मिली समस्याओं के बारे में एक गुमनाम संदेश भेजें। आपका नाम और ईमेल एकत्र नहीं किया जाता।',contact_ph:'अपना संदेश लिखें…',send:'संदेश भेजें',err_msg:'कृपया एक संदेश लिखें।',
 faq:[['क्या टेस्ट देने के लिए खाता ज़रूरी है?','नहीं। आप अतिथि के रूप में टेस्ट बना और दे सकते हैं।'],['मैं अपने टेस्ट कैसे सहेजूँ?','निःशुल्क खाता बनाएँ और साइन इन करें। साइन इन रहते हुए पूरे किए गए टेस्ट अपने आप सहेजे जाते हैं।'],['अतिथि टेस्ट का क्या होता है?','वे ब्राउज़र टैब बंद करने तक पिछले टेस्ट में उपलब्ध रहते हैं।'],['ट्यूटर और टेस्ट मोड में क्या अंतर है?','ट्यूटर मोड हर उत्तर के तुरंत बाद व्याख्या दिखाता है। टेस्ट मोड सब कुछ अंत में दिखाता है।'],['मैं अपना पासवर्ड भूल गया/गई।','खाते केवल आपके ब्राउज़र में सहेजे जाते हैं, इसलिए पासवर्ड वापस नहीं मिल सकते। नया खाता बनाएँ।'],['मेरा डेटा कहाँ सहेजा जाता है?','इस डिवाइस पर आपके ब्राउज़र के लोकल स्टोरेज में। साइट डेटा साफ़ करने पर यह हट जाता है।']],
 signin:'साइन इन',create_acct_h:'निःशुल्क खाता बनाएँ',create_acct:'खाता बनाएँ',uname:'उपयोगकर्ता नाम',email:'ईमेल',pw:'पासवर्ड',pw8:'पासवर्ड (8+ अक्षर)',acct_h:'खाता सेटिंग',profile:'प्रोफ़ाइल',saved_n:'{n} सहेजे गए टेस्ट',saved_1:'1 सहेजा गया टेस्ट',save:'बदलाव सहेजें',chpw:'पासवर्ड बदलें',curpw:'मौजूदा पासवर्ड',newpw:'नया पासवर्ड (8+ अक्षर)',updpw:'पासवर्ड अपडेट करें',session:'सत्र',signout:'साइन आउट',del_h:'खाता हटाएँ',del_p:'यह इस ब्राउज़र से आपका खाता और सभी सहेजे गए टेस्ट स्थायी रूप से हटा देता है।',del_btn:'खाता हटाएँ',
 e_email:'मान्य ईमेल पता दर्ज करें।',e_uname:'उपयोगकर्ता नाम दर्ज करें।',e_pw8:'कम से कम 8 अक्षरों का पासवर्ड उपयोग करें।',e_exists:'इस ईमेल से खाता पहले से मौजूद है। साइन इन करें।',e_wrong:'ईमेल या पासवर्ड गलत है।',e_inuse:'यह ईमेल पहले से उपयोग में है।',e_cur:'मौजूदा पासवर्ड गलत है।',e_new8:'नया पासवर्ड कम से कम 8 अक्षरों का होना चाहिए।',
@@ -1062,18 +1062,18 @@ sub:{'Biostatistics':'बायोस्टैटिस्टिक्स','Card
 zh:{
 nav_home:'首页',nav_create:'创建测试',nav_prior:'历史测试',nav_search:'搜索',nav_services:'更多服务',nav_donate:'捐助',nav_account:'账户',menu:'菜单',lang_label:'语言',
 t_labs:'化验参考值',t_calc:'计算器',t_hint:'右键点击选项可将其划掉。选中题干文字即可高亮；点击高亮可取消。',close:'关闭',labs_search:'搜索化验项目',labs_src:'参考范围依据 NBME 化验参考值。',th_test:'项目',th_ref:'参考范围',th_si:'国际单位',labs_none:'没有匹配的项目。',
-f_about:'关于',f_help:'帮助',f_tm:'Next Level Bank 是 Sherlock VIP Solutions 的商标。',f_study:'练习内容仅供学习使用。',
-guest:'您正在以访客身份使用 Next Level Bank。测试仅保留到您关闭此标签页为止。<a href="#/account">创建免费账户</a>即可保存。',
+f_about:'关于',f_help:'帮助',f_tm:'Next Level Differentials™ 是 Sherlock VIP Solutions 的商标。',f_study:'练习内容仅供学习使用。',
+guest:'您正在以访客身份使用 Next Level Differentials。测试仅保留到您关闭此标签页为止。<a href="#/account">创建免费账户</a>即可保存。',
 lang_note:'题目和解析目前仅提供英文版本。',
 home_h1:'夯实核心概念的练习题。',home_sub:'一个教您理解“为什么”的 USMLE Step 2 CK 题库。',home_cta1:'创建测试',home_cta2:'查看历史测试',
 st_q:'道练习题',st_t:'个主题',st_free:'免费',st_free2:'使用',
 home_quote_by:'由医生创办的 USMLE Step 2 CK 备考资源',
-home_quote:'您不必在质量与成本之间妥协。Next Level Bank 由一位接受常春藤盟校培训的医生兼资深导师打造，旨在免费帮助您提高分数。',
+home_quote:'您不必在质量与成本之间妥协。Next Level Differentials 由一位接受常春藤盟校培训的医生兼资深导师打造，旨在免费帮助您提高分数。',
 c1h:'免费创建您的专属测试',c1p:'选择主题、题目数量和模式：辅导模式或测试模式。',c2h:'从每道题中学习',c2p:'解析由经验丰富的导师撰写，逐一讲解正确选项和错误选项。',c3h:'追踪您的进步',c3p:'免费登录即可保存每次测试，随时回顾。',
 create_h:'创建测试',topics:'主题',sel_all:'全选',clear:'清除',soon:'（即将推出）',nq:'题目数量（最多 {n} 道）',mode:'模式',m_tutor:'辅导模式：每题作答后查看解析',m_test:'测试模式：全部完成后查看解析',start:'开始测试',err_topic:'请至少选择一个主题。',
 prior_h:'历史测试',th_date:'日期',th_mode:'模式',th_topics:'主题',th_score:'得分',tutor:'辅导',test:'测试',n_topics:'{n} 个主题',review:'回顾',no_tests:'暂无测试',no_tests_p:'完成的测试将显示在这里。',
 search_h:'搜索题目',search_l:'按主题、关键词、学科或题目 ID（例如 27KM）搜索',qid:'ID',cs_part:'连续病例 · 第 {i} 部分，共 {n} 部分',cs_re:'病例题干（与第 1 部分相同）：点击重读',search_ph:'例如 hyperkalemia、gout、dementia',results_n:'{n} 个结果',result_1:'1 个结果',no_match:'没有匹配结果',no_match_p:'请尝试更短的关键词或学科名称。',s_hint:'点击题目查看完整内容，再次点击即可作为单题测试作答。',s_more:'点击查看完整题目',s_open:'再次点击以作答此题 →',
-about_h:'关于 Next Level Bank',
+about_h:'关于 Next Level Differentials',
 about_p1:'本网站由一位在职内科医生创建，拥有超过 10 年的辅导经验。从大学到住院医师阶段，我一直被选派教学，帮助同学和同事。我在排名前 10 的内科住院医师项目接受培训，USMLE Step 2 CK 成绩位列前四分之一。',
 about_p2:'本网站旨在为全球医学生免费提供高水平的备考资源。欢迎使用这里的资源，如发现任何问题，请留下反馈。也欢迎了解本网站的其他服务，包括个性化辅导。',
 about_p3:'祝您学习顺利！',
@@ -1081,8 +1081,8 @@ svc_h:'更多服务',svc_rep:'成绩报告',svc_rep_p:'查看您在历史测试�
 rep_h:'成绩报告',rep_sub:'您 {n} 次历史测试中各主题的正确率。',rep_sub1:'您 1 次历史测试中各主题的正确率。',rep_none:'暂无已完成的测试。完成一次测试即可查看各主题的成绩。',rep_overall:'总计',th_topic:'主题',th_correct:'答对',th_pct:'正确率',
 tut_h:'辅导',tut_p:'预约经验丰富的导师进行一对一或小组辅导。填写以下表格，我们将通过电子邮件回复您。',f_title:'标题',f_title_ph:'例如 Step 2 CK 一对一辅导',f_email:'电子邮件',f_subject:'主题',f_subject_ph:'例如 心脏病学和生物统计学，每周小组辅导',send_req:'发送请求',
 sending:'正在发送…',sent_ok:'谢谢！您的消息已发送。',sent_err:'抱歉，消息未能发送，请稍后重试。',err_fields:'请填写所有字段。',
-donate_h:'捐助',donate_p:'Next Level Bank 依靠用户的慷慨支持保持免费。如果这些资源对您有帮助，欢迎在 Buy Me a Coffee 上支持新题目和新功能。',donate_btn:'请我喝杯咖啡',donate_note:'将在新标签页中打开 buymeacoffee.com。',
-help_h:'帮助',qfb_h:'就本题提交问题或反馈',qfb_p:'您的消息将连同本题一起发送给 Next Level Bank 团队。我们不会收集您的姓名或电子邮件。',qfb_ph:'请输入您的问题或反馈…',qfb_send:'发送反馈',contact_h:'联系我们',contact_p:'匿名发送问题、反馈或您发现的问题。我们不会收集您的姓名或电子邮件。',contact_ph:'请输入您的消息…',send:'发送消息',err_msg:'请输入消息内容。',
+donate_h:'捐助',donate_p:'Next Level Differentials 依靠用户的慷慨支持保持免费。如果这些资源对您有帮助，欢迎在 Buy Me a Coffee 上支持新题目和新功能。',donate_btn:'请我喝杯咖啡',donate_note:'将在新标签页中打开 buymeacoffee.com。',
+help_h:'帮助',qfb_h:'就本题提交问题或反馈',qfb_p:'您的消息将连同本题一起发送给 Next Level Differentials 团队。我们不会收集您的姓名或电子邮件。',qfb_ph:'请输入您的问题或反馈…',qfb_send:'发送反馈',contact_h:'联系我们',contact_p:'匿名发送问题、反馈或您发现的问题。我们不会收集您的姓名或电子邮件。',contact_ph:'请输入您的消息…',send:'发送消息',err_msg:'请输入消息内容。',
 faq:[['参加测试需要账户吗？','不需要。您可以以访客身份创建并参加测试。'],['如何保存我的测试？','创建免费账户并登录。登录状态下完成的测试会自动保存。'],['访客测试会怎样？','在您关闭浏览器标签页之前，它们会保留在“历史测试”中。'],['辅导模式和测试模式有什么区别？','辅导模式在每题作答后立即显示解析；测试模式在最后统一显示。'],['我忘记了密码。','账户仅保存在您的浏览器中，因此无法找回密码。请创建新账户。'],['我的数据保存在哪里？','保存在此设备浏览器的本地存储中。清除网站数据会将其删除。']],
 signin:'登录',create_acct_h:'创建免费账户',create_acct:'创建账户',uname:'用户名',email:'电子邮件',pw:'密码',pw8:'密码（至少 8 个字符）',acct_h:'账户设置',profile:'个人资料',saved_n:'已保存 {n} 次测试',saved_1:'已保存 1 次测试',save:'保存更改',chpw:'修改密码',curpw:'当前密码',newpw:'新密码（至少 8 个字符）',updpw:'更新密码',session:'会话',signout:'退出登录',del_h:'删除账户',del_p:'这将从此浏览器中永久删除您的账户和所有已保存的测试。',del_btn:'删除账户',
 e_email:'请输入有效的电子邮件地址。',e_uname:'请输入用户名。',e_pw8:'密码至少需要 8 个字符。',e_exists:'该电子邮件已注册账户，请直接登录。',e_wrong:'电子邮件或密码不正确。',e_inuse:'该电子邮件已被使用。',e_cur:'当前密码不正确。',e_new8:'新密码至少需要 8 个字符。',
@@ -1095,18 +1095,18 @@ sub:{'Biostatistics':'生物统计学','Cardiology':'心脏病学','Dermatology'
 ar:{
 nav_home:'الرئيسية',nav_create:'إنشاء اختبار',nav_prior:'الاختبارات السابقة',nav_search:'بحث',nav_services:'خدمات أخرى',nav_donate:'تبرّع',nav_account:'الحساب',menu:'القائمة',lang_label:'اللغة',
 t_labs:'القيم المخبرية',t_calc:'الآلة الحاسبة',t_hint:'انقر بزر الفأرة الأيمن على أحد الخيارات لشطبه. حدّد نصًا في السؤال لتمييزه، وانقر على النص المميَّز لإزالة التمييز.',close:'إغلاق',labs_search:'ابحث في التحاليل المخبرية',labs_src:'النطاقات المرجعية مأخوذة من قائمة القيم المخبرية الخاصة بـ NBME.',th_test:'التحليل',th_ref:'النطاق المرجعي',th_si:'وحدات SI',labs_none:'لا توجد تحاليل مطابقة.',
-f_about:'من نحن',f_help:'المساعدة',f_tm:'Next Level Bank علامة تجارية لشركة Sherlock VIP Solutions.',f_study:'محتوى التدريب لأغراض الدراسة فقط.',
-guest:'أنت تستخدم Next Level Bank كضيف. تُحفظ الاختبارات فقط حتى تغلق علامة التبويب هذه. <a href="#/account">أنشئ حسابًا مجانيًا</a> لحفظها.',
+f_about:'من نحن',f_help:'المساعدة',f_tm:'Next Level Differentials™ علامة تجارية لشركة Sherlock VIP Solutions.',f_study:'محتوى التدريب لأغراض الدراسة فقط.',
+guest:'أنت تستخدم Next Level Differentials كضيف. تُحفظ الاختبارات فقط حتى تغلق علامة التبويب هذه. <a href="#/account">أنشئ حسابًا مجانيًا</a> لحفظها.',
 lang_note:'الأسئلة والشروح متاحة حاليًا باللغة الإنجليزية.',
 home_h1:'أسئلة تدريبية ترسّخ المفاهيم العميقة.',home_sub:'بنك أسئلة لامتحان USMLE Step 2 CK يعلّمك «لماذا».',home_cta1:'إنشاء اختبار',home_cta2:'مراجعة الاختبارات السابقة',
 st_q:'سؤال تدريبي',st_t:'موضوعًا',st_free:'مجاني',st_free2:'للاستخدام',
 home_quote_by:'تحضير لامتحان USMLE Step 2 CK أسّسه طبيب',
-home_quote:'لا ينبغي أن تضحّي بالجودة من أجل التكلفة. Next Level Bank مورد أعدّه طبيب تلقّى تدريبه في جامعات Ivy League ومدرّس متميّز، صُمّم لرفع درجتك مجانًا.',
+home_quote:'لا ينبغي أن تضحّي بالجودة من أجل التكلفة. Next Level Differentials مورد أعدّه طبيب تلقّى تدريبه في جامعات Ivy League ومدرّس متميّز، صُمّم لرفع درجتك مجانًا.',
 c1h:'أنشئ اختبارك الخاص مجانًا',c1p:'اختر المواضيع وعدد الأسئلة والنمط: المدرّس أو الاختبار.',c2h:'تعلّم من كل إجابة',c2p:'شروح كتبها مدرّس متمرّس تتناول الإجابة الصحيحة والإجابات الخاطئة.',c3h:'تابع تقدّمك',c3p:'سجّل الدخول مجانًا لحفظ كل اختبار ومراجعته في أي وقت.',
 create_h:'إنشاء اختبار',topics:'المواضيع',sel_all:'تحديد الكل',clear:'مسح',soon:'(قريبًا)',nq:'عدد الأسئلة (الحد الأقصى {n})',mode:'النمط',m_tutor:'المدرّس: اطّلع على الشرح بعد كل سؤال',m_test:'الاختبار: اطّلع على جميع الشروح في النهاية',start:'ابدأ الاختبار',err_topic:'اختر موضوعًا واحدًا على الأقل.',
 prior_h:'الاختبارات السابقة',th_date:'التاريخ',th_mode:'النمط',th_topics:'المواضيع',th_score:'الدرجة',tutor:'المدرّس',test:'الاختبار',n_topics:'{n} مواضيع',review:'مراجعة',no_tests:'لا توجد اختبارات بعد',no_tests_p:'ستظهر الاختبارات المكتملة هنا.',
 search_h:'البحث في الأسئلة',search_l:'ابحث حسب الموضوع أو الكلمة المفتاحية أو التخصص أو رقم السؤال (مثل 27KM)',qid:'ID',cs_part:'حالة متتابعة · الجزء {i} من {n}',cs_re:'نص الحالة (كما في الجزء 1): انقر لإعادة القراءة',search_ph:'مثل hyperkalemia أو gout أو dementia',results_n:'{n} نتيجة',result_1:'نتيجة واحدة',no_match:'لا توجد نتائج',no_match_p:'جرّب كلمة أقصر أو اسم تخصص.',s_hint:'انقر على سؤال لقراءته كاملًا. انقر مرة أخرى للإجابة عنه كاختبار من سؤال واحد.',s_more:'انقر لقراءة السؤال كاملًا',s_open:'انقر مرة أخرى للإجابة عن هذا السؤال ←',
-about_h:'عن Next Level Bank',
+about_h:'عن Next Level Differentials',
 about_p1:'أنشأ هذا الموقع طبيب باطنية ممارس لديه أكثر من 10 سنوات من الخبرة في التدريس الخصوصي. اختِرتُ للتدريس منذ المرحلة الجامعية وحتى الإقامة لمساعدة زملائي. تدرّبت في أحد أفضل 10 برامج للطب الباطني، وحصلت على درجة في الربع الأعلى في امتحان USMLE Step 2 CK.',
 about_p2:'أُنشئ هذا الموقع لتقديم تحضير بمستوى متميّز مجانًا لطلاب الطب في جميع أنحاء العالم. استمتع بالموارد وشاركنا ملاحظاتك حول أي مشكلة. اطّلع على الخدمات الإضافية في هذا الموقع، ومنها التدريس الخصوصي الفردي.',
 about_p3:'بالتوفيق في دراستك!',
@@ -1114,8 +1114,8 @@ svc_h:'خدمات أخرى',svc_rep:'تقارير الأداء',svc_rep_p:'اط�
 rep_h:'تقرير الأداء',rep_sub:'نسبة الإجابات الصحيحة حسب الموضوع في اختباراتك السابقة ({n}).',rep_sub1:'نسبة الإجابات الصحيحة حسب الموضوع في اختبارك السابق.',rep_none:'لا توجد اختبارات مكتملة بعد. أكمل اختبارًا لعرض أدائك حسب الموضوع.',rep_overall:'الإجمالي',th_topic:'الموضوع',th_correct:'الصحيحة',th_pct:'نسبة الإجابات الصحيحة',
 tut_h:'التدريس الخصوصي',tut_p:'احجز جلسة فردية أو جماعية مع مدرّس متمرّس. املأ النموذج وستتلقى ردًا عبر البريد الإلكتروني.',f_title:'العنوان',f_title_ph:'مثل: جلسة فردية لامتحان Step 2 CK',f_email:'البريد الإلكتروني',f_subject:'الموضوع',f_subject_ph:'مثل: أمراض القلب والإحصاء الحيوي، جلسات جماعية أسبوعية',send_req:'إرسال الطلب',
 sending:'جارٍ الإرسال…',sent_ok:'شكرًا لك! تم إرسال رسالتك.',sent_err:'عذرًا، تعذّر إرسال الرسالة. حاول مرة أخرى لاحقًا.',err_fields:'يرجى ملء جميع الحقول.',
-donate_h:'تبرّع',donate_p:'يبقى Next Level Bank مجانيًا بفضل كرم مستخدميه. إذا ساعدتك هذه الموارد، يمكنك دعم أسئلة وميزات جديدة عبر Buy Me a Coffee.',donate_btn:'ادعمنا بفنجان قهوة',donate_note:'يفتح buymeacoffee.com في علامة تبويب جديدة.',
-help_h:'المساعدة',qfb_h:'أرسل سؤالًا أو ملاحظة حول هذا السؤال',qfb_p:'تُرسَل رسالتك إلى فريق Next Level Bank مرفقة بهذا السؤال. لا نجمع اسمك أو بريدك الإلكتروني.',qfb_ph:'اكتب سؤالك أو ملاحظتك…',qfb_send:'إرسال الملاحظة',contact_h:'تواصل معنا',contact_p:'أرسل رسالة مجهولة الهوية بأسئلتك أو ملاحظاتك أو أي مشكلات واجهتها. لا نجمع اسمك أو بريدك الإلكتروني.',contact_ph:'اكتب رسالتك…',send:'إرسال الرسالة',err_msg:'يرجى كتابة رسالة.',
+donate_h:'تبرّع',donate_p:'يبقى Next Level Differentials مجانيًا بفضل كرم مستخدميه. إذا ساعدتك هذه الموارد، يمكنك دعم أسئلة وميزات جديدة عبر Buy Me a Coffee.',donate_btn:'ادعمنا بفنجان قهوة',donate_note:'يفتح buymeacoffee.com في علامة تبويب جديدة.',
+help_h:'المساعدة',qfb_h:'أرسل سؤالًا أو ملاحظة حول هذا السؤال',qfb_p:'تُرسَل رسالتك إلى فريق Next Level Differentials مرفقة بهذا السؤال. لا نجمع اسمك أو بريدك الإلكتروني.',qfb_ph:'اكتب سؤالك أو ملاحظتك…',qfb_send:'إرسال الملاحظة',contact_h:'تواصل معنا',contact_p:'أرسل رسالة مجهولة الهوية بأسئلتك أو ملاحظاتك أو أي مشكلات واجهتها. لا نجمع اسمك أو بريدك الإلكتروني.',contact_ph:'اكتب رسالتك…',send:'إرسال الرسالة',err_msg:'يرجى كتابة رسالة.',
 faq:[['هل أحتاج إلى حساب لأداء اختبار؟','لا. يمكنك إنشاء الاختبارات وأداؤها كضيف.'],['كيف أحفظ اختباراتي؟','أنشئ حسابًا مجانيًا وسجّل الدخول. تُحفظ الاختبارات التي تكملها أثناء تسجيل الدخول تلقائيًا.'],['ماذا يحدث لاختبارات الضيف؟','تبقى متاحة في «الاختبارات السابقة» حتى تغلق علامة تبويب المتصفح.'],['ما الفرق بين نمط المدرّس ونمط الاختبار؟','يعرض نمط المدرّس الشرح مباشرة بعد كل إجابة، بينما يعرض نمط الاختبار كل شيء في النهاية.'],['نسيت كلمة المرور.','تُحفظ الحسابات في متصفحك فقط، لذا لا يمكن استعادة كلمات المرور. أنشئ حسابًا جديدًا.'],['أين تُحفظ بياناتي؟','في التخزين المحلي لمتصفحك على هذا الجهاز. يؤدي مسح بيانات الموقع إلى حذفها.']],
 signin:'تسجيل الدخول',create_acct_h:'أنشئ حسابًا مجانيًا',create_acct:'إنشاء حساب',uname:'اسم المستخدم',email:'البريد الإلكتروني',pw:'كلمة المرور',pw8:'كلمة المرور (8 أحرف أو أكثر)',acct_h:'إعدادات الحساب',profile:'الملف الشخصي',saved_n:'{n} اختبارات محفوظة',saved_1:'اختبار واحد محفوظ',save:'حفظ التغييرات',chpw:'تغيير كلمة المرور',curpw:'كلمة المرور الحالية',newpw:'كلمة المرور الجديدة (8 أحرف أو أكثر)',updpw:'تحديث كلمة المرور',session:'الجلسة',signout:'تسجيل الخروج',del_h:'حذف الحساب',del_p:'يؤدي هذا إلى حذف حسابك وجميع الاختبارات المحفوظة في هذا المتصفح نهائيًا.',del_btn:'حذف الحساب',
 e_email:'أدخل بريدًا إلكترونيًا صالحًا.',e_uname:'أدخل اسم مستخدم.',e_pw8:'استخدم كلمة مرور من 8 أحرف على الأقل.',e_exists:'يوجد حساب بهذا البريد الإلكتروني بالفعل. سجّل الدخول.',e_wrong:'البريد الإلكتروني أو كلمة المرور غير صحيحة.',e_inuse:'هذا البريد الإلكتروني مستخدم بالفعل.',e_cur:'كلمة المرور الحالية غير صحيحة.',e_new8:'يجب أن تتكوّن كلمة المرور الجديدة من 8 أحرف على الأقل.',
@@ -7185,7 +7185,7 @@ home(){return`
 <div class="stats"><div><b>${BANK.length}</b><span class="muted">${t('st_q')}</span></div><div><b>${new Set(BANK.map(q=>q.subj)).size}</b><span class="muted">${t('st_t')}</span></div><div><b>${t('st_free')}</b><span class="muted">${t('st_free2')}</span></div></div>
 </div>
 <figure class="testi"><blockquote><p class="quote">${t('home_quote')}</p></blockquote>
-<figcaption><span class="av" aria-hidden="true">N</span><span class="who"><b>Next Level Bank</b><span>${t('home_quote_by')}</span></span></figcaption></figure></section>
+<figcaption><span class="av" aria-hidden="true">N</span><span class="who"><b>Next Level Differentials</b><span>${t('home_quote_by')}</span></span></figcaption></figure></section>
 ${langNote()}
 <div class="grid">
 <div class="card"><h3>${t('c1h')}</h3><p class="muted">${t('c1p')}</p></div>
@@ -7416,7 +7416,7 @@ function chrome(){const k=curKey;document.documentElement.lang=lang==='zh'?'zh-C
  $('#menu').textContent=t('menu');
  document.querySelectorAll('[data-i]').forEach(e=>e.innerHTML=t(e.dataset.i));
  document.querySelectorAll('.flinks a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#/'+k));
- const nav=NAV.find(n=>n[0]===k);document.title=k==='home'?'Next Level Bank':t(nav?nav[1]:TITLES[k])+' – Next Level Bank'}
+ const nav=NAV.find(n=>n[0]===k);document.title=k==='home'?'Next Level Differentials':t(nav?nav[1]:TITLES[k])+' – Next Level Differentials'}
 let curKey='home';
 function route(){const key=(location.hash.replace(/^#\/?/,'')||'home').split('/')[0];curKey=pages[key]?key:'home';
 run=null;closeTool('labs');closeTool('calc');if(curKey!=='search')sOpen=null;
@@ -7491,7 +7491,7 @@ else if(id==='qfbf'){$('#qfbok').textContent='';const m=v('qfbm').trim(),q=run&&
 else if(id==='contactf'){$('#cmok').textContent='';const m=v('cm').trim();
  if(!m)return err('cmerr',t('err_msg'));
  if(v('chp'))return void($('#cmok').textContent=t('sent_ok'));
- await submitForm(e.target,{_subject:'Anonymous message from Next Level Bank',Message:m,Language:lang},'cmerr','cmok')}
+ await submitForm(e.target,{_subject:'Anonymous message from Next Level Differentials',Message:m,Language:lang},'cmerr','cmok')}
 });
 $('#menu').onclick=()=>{const o=$('#nav').classList.toggle('open');$('#menu').setAttribute('aria-expanded',o)};
 $('#yr').textContent=new Date().getFullYear();
